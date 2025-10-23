@@ -1,0 +1,8 @@
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\obj\Debug\BasicosDelegadosUno.csproj.AssemblyReference.cache
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\obj\Debug\BasicosDelegadosUno.csproj.CoreCompileInputs.cache
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\bin\Debug\BasicosDelegadosUno.exe.config
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\bin\Debug\BasicosDelegadosUno.exe
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\bin\Debug\BasicosDelegadosUno.pdb
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\obj\Debug\BasicosDelegadosUno.exe
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\obj\Debug\BasicosDelegadosUno.pdb
+C:\Users\asalalc1312\source\repos\BasicosDelegadosUno\BasicosDelegadosUno\obj\Debug\BasicosDelegadosUno.exe.config
